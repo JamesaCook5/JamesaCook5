@@ -42,7 +42,7 @@ Plots of real-world data showing the distributions studied at A-level, putting a
 
 ## Outside code
 
-I tutor A-level maths and computer science, and I make short educational videos on the same topics (5.6M views so far).
+I tutor A-level maths and computer science, and I make short educational videos on the same topics (1.3M likes so far).
 
 ## Get in touch
 
